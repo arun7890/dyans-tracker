@@ -2,6 +2,7 @@
   "name": "scratch",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://arun7890.github.io/dyans-tracker/",
   "type": "module",
   "scripts": {
     "dev": "vite",
